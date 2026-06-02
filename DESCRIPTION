@@ -1,0 +1,10 @@
+Package: rpackagetutorial
+Title: Week 10 Creating a Package Tutorial
+Version: 0.0.0.1000
+Authors@R: 
+    person("Ryan", "Monkman", , email = "rmonkman@uoregon.edu", role = c("aut", "cre"))
+Description: A tutorial package for learning how to build R packages.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
