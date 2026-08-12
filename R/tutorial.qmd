@@ -1,0 +1,28 @@
+---
+title: "tutorial"
+format: html
+editor: visual
+---
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+
+## 
+
+do qurto file to go through data and have has steps to a list
+
+Build it from scratch with everyone duting class
+
+have a finsihed one that point people to\
+but github link on the qaurto file
+
+minihack - write own package - downlaod it - and use the fucntions to complete something with data
+
+go through 3 functions
+
+one that is simple and a few that are more complex and explain the skelton bits in depth
+
+once it is loaded as a package load it and trty the fucntions on some practice data
+
+make qaurto file to outline steps rather than walking through the qaurto file itself
